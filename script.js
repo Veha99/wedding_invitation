@@ -26,7 +26,7 @@
     }
     let name = encodedName;
     try { name = decodeURIComponent(encodedName); } catch (_) {}
-    name = name.trim();
+    name = name.replace(/_/g, ' ').trim();
     nameElement.textContent = name;
   }
 
