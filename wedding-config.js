@@ -14,7 +14,7 @@ window.WEDDING_CONFIG = {
 
   // Cambodia time (UTC+7). Example only, not a verified event date.
   weddingDate: '2026-12-19T17:00:00+07:00',
-  weddingDayLabel: 'Saturday, 19 December 2026',
+  weddingDayLabel: 'Saturday, 19th December 2026',
   weddingDayLabelKm: 'ថ្ងៃសៅរ៍ ទី១៩ ខែធ្នូ ឆ្នាំ២០២៦',
   ceremonyTime: '5:00 PM',
   receptionTime: '6:00 PM',

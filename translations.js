@@ -26,13 +26,13 @@ window.WEDDING_TRANSLATIONS = [
   ['.details .section-heading .eyebrow', 'MARK YOUR CALENDAR', 'សូមកត់ថ្ងៃទុក'],
   ['.details .section-title', 'The <em>big day</em>', '<em>ថ្ងៃដ៏ពិសេស</em>'],
   ['.details .section-heading p:last-child', "We can't wait to celebrate, laugh, and dance with you.", 'យើងទន្ទឹងរង់ចាំអបអរសាទរ សើចសប្បាយ និងរាំជាមួយលោកអ្នក។'],
-  ['#hero-date', 'SATURDAY, 19 DECEMBER 2026', 'ថ្ងៃសៅរ៍ ទី១៩ ខែធ្នូ ឆ្នាំ២០២៦'],
+  ['#hero-date', 'SATURDAY, 19th DECEMBER 2026', 'ថ្ងៃសៅរ៍ ទី១៩ ខែធ្នូ ឆ្នាំ២០២៦'],
   ['.gift .eyebrow', 'A GIFT OF LOVE', 'អំណោយដោយក្តីស្រឡាញ់'],
   ['#gift-heading', 'Send a gift', 'ផ្ញើអំណោយ'],
   ['.gift__message', 'Your presence is the greatest gift. If you wish to send us a little something, you can do so here.', 'វត្តមានរបស់លោកអ្នកគឺជាអំណោយដ៏មានតម្លៃបំផុត។ ប្រសិនបើលោកអ្នកមានបំណងផ្ញើអំណោយជូនពួកយើង អាចធ្វើតាមនេះបាន។'],
   ['#gift-toggle-label', 'Accept a gift', 'ទទួលអំណោយ'],
   ['#gift-payment-link', 'Send a gift via ABA Pay', 'ផ្ញើអំណោយតាម ABA Pay'],
-  ['#invitation-date', 'Saturday, 19 December 2026', 'ថ្ងៃសៅរ៍ ទី១៩ ខែធ្នូ ឆ្នាំ២០២៦'],
+  ['#invitation-date', 'Saturday, 19th December 2026', 'ថ្ងៃសៅរ៍ ទី១៩ ខែធ្នូ ឆ្នាំ២០២៦'],
   ['#invitation-time', '5:00 PM', '០៥:០០ ល្ងាច'],
   ['#invitation-location', "The bride's residence", 'គេហដ្ធានខាងស្រី'],
   ['#invitation-address', 'Phnom Penh, Cambodia', 'ភ្នំពេញ ប្រទេសកម្ពុជា'],
@@ -62,9 +62,9 @@ window.WEDDING_TRANSLATIONS.push(
   ['.wedding-timeline .section-title', 'Our <em>timeline</em>', '<em>កម្មវិធីមង្គលការ</em>'],
   ['.wedding-timeline .section-heading p:last-child', 'Traditional ceremonies and celebrations with our families.', 'ពិធីប្រពៃណី និងការអបអរសាទរជាមួយក្រុមគ្រួសាររបស់យើង។'],
   ['.wedding-timeline__day:nth-child(1) > .eyebrow', 'DAY ONE', 'ថ្ងៃទីមួយ'],
-  ['.wedding-timeline__day:nth-child(1) h3', 'Friday, 18 December 2026', 'ថ្ងៃសុក្រ ទី១៨ ខែធ្នូ ឆ្នាំ២០២៦'],
+  ['.wedding-timeline__day:nth-child(1) h3', 'Friday, 18th December 2026', 'ថ្ងៃសុក្រ ទី១៨ ខែធ្នូ ឆ្នាំ២០២៦'],
   ['.wedding-timeline__day:nth-child(2) > .eyebrow', 'DAY TWO', 'ថ្ងៃទីពីរ'],
-  ['.wedding-timeline__day:nth-child(2) h3', 'Saturday, 19 December 2026', 'ថ្ងៃសៅរ៍ ទី១៩ ខែធ្នូ ឆ្នាំ២០២៦']
+  ['.wedding-timeline__day:nth-child(2) h3', 'Saturday, 19th December 2026', 'ថ្ងៃសៅរ៍ ទី១៩ ខែធ្នូ ឆ្នាំ២០២៦']
 );
 
 window.WEDDING_UI_TEXT = {
