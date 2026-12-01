@@ -1546,7 +1546,7 @@ html[lang="en"] .intro__heading .intro__name-first {
     position: absolute;
     top: 25px;
     bottom: 25px;
-    left: 59px;
+    left: 79px;
     width: 1px;
     background: #d9c9a4;
 }
@@ -1554,24 +1554,27 @@ html[lang="en"] .intro__heading .intro__name-first {
 .wedding-timeline__item {
     position: relative;
     display: grid;
-    grid-template-columns: 46px 18px minmax(0, 1fr);
+    grid-template-columns: 66px 18px minmax(0, 1fr);
     align-items: center;
-    gap: 10px;
-    min-height: 72px;
+    gap: 8px;
+    min-height: 80px;
     padding: 7px 0;
 }
 
 .wedding-timeline__icon {
     display: grid;
     place-items: center;
-    width: 42px;
-    height: 42px;
-    color: #B7A06B;
+    width: 66px;
+    height: 66px;
+    border: 1px solid #ded5d2;
+    background: #fff;
+    box-shadow: 0 2px 7px #51413e30;
+    color: #51413e;
 }
 
 .wedding-timeline__icon svg {
-    width: 40px;
-    height: 40px;
+    width: 54px;
+    height: 54px;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.7;
@@ -2390,8 +2393,23 @@ html[lang="km"] #gift-payment-link {
     }
 
     .wedding-timeline__item {
-        grid-template-columns: 42px 18px minmax(0, 1fr);
-        gap: 8px;
+        grid-template-columns: 54px 16px minmax(0, 1fr);
+        gap: 7px;
+        min-height: 68px;
+    }
+
+    .wedding-timeline__list::before {
+        left: 70px;
+    }
+
+    .wedding-timeline__icon {
+        width: 54px;
+        height: 54px;
+    }
+
+    .wedding-timeline__icon svg {
+        width: 44px;
+        height: 44px;
     }
 
     .wedding-timeline__item p {
