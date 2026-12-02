@@ -22,10 +22,10 @@
       const base = location.hostname.endsWith('github.io') && segments.length ? `/${segments[0]}/` : '/';
       window.WEDDING_ASSET_BASE = base;
       document.querySelector('link[rel="icon"]').href = `${base}assets/wedding-logo.svg?v=1`;
-      document.write(`<link rel="stylesheet" href="${base}styles.css?v=68" />`);
-      document.write(`<script src="${base}wedding-config.js?v=10" defer><\/script>`);
-      document.write(`<script src="${base}translations.js?v=10" defer><\/script>`);
-      document.write(`<script src="${base}script.js?v=23" defer><\/script>`);
+      document.write(`<link rel="stylesheet" href="${base}styles.css?v=71" />`);
+      document.write(`<script src="${base}wedding-config.js?v=11" defer><\/script>`);
+      document.write(`<script src="${base}translations.js?v=12" defer><\/script>`);
+      document.write(`<script src="${base}script.js?v=26" defer><\/script>`);
     })();
   </script>
 </head>
@@ -230,11 +230,11 @@
           <p class="eyebrow">THE JOURNEY THAT BROUGHT US HERE</p>
           <h2 class="section-title">Our <em>love story</em></h2>
           <div class="short-rule"></div>
-          <p>Some stories are written in the stars, and others are written in the little moments that become everything.
-          </p>
-          <p>Through every laugh, every adventure, and every ordinary day made extraordinary, our favorite part has been
-            finding our way to each other.</p>
-          <p>Now, surrounded by our favorite people, we're beginning our most beautiful chapter yet.</p>
+          <p>Our story began in high school, when our paths first crossed and a special connection started to grow.</p>
+          <p>For twelve years, we’ve stayed by each other’s side through every joy and challenge, loving one another
+            through thick and thin.</p>
+          <p>Now, we’re grateful for the journey that brought us here and excited to begin our next chapter together,
+            surrounded by the people we love.</p>
           <span class="story__signature" id="story-signature">Veha & Kimmey</span>
         </div>
       </section>
@@ -281,24 +281,17 @@
         </div>
         <svg class="timeline-icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
           <symbol id="timeline-icon-scroll" viewBox="0 0 48 48">
-            <path d="M10 33h30l-5 7H8zM12 29l6-20h20l-6 20z" />
-            <path d="M17 25h17M18 21h17M19 17h17M20 13h17M24 9l4-4h10" />
-            <ellipse cx="31" cy="5" rx="7" ry="2.5" />
-            <path d="M14 33v7m19-7v7M6 43h36" />
+            <path d="M12 11h25v27H12a4 4 0 0 1 0-8h25M12 11a4 4 0 0 0-4 4v19M16 16h16M16 22h16M16 28h12" />
+            <path d="m10 37 4 3" />
           </symbol>
-          <symbol id="timeline-icon-monk" viewBox="0 0 48 48">
-            <circle cx="24" cy="9" r="4" />
-            <path d="M18 21c0-4 2-7 6-7s6 3 6 7v7l-6 4-6-4z" />
-            <path d="M19 21c-5 1-8 5-8 9 0 3 3 5 7 5h12c4 0 7-2 7-5 0-4-3-8-8-9M21 20l3 4 3-4M24 24v6" />
-            <path d="M15 35c2 3 5 4 9 4s7-1 9-4M11 43h26" />
+          <symbol id="timeline-icon-couple" viewBox="0 0 48 48">
+            <circle cx="18" cy="13" r="5" />
+            <circle cx="31" cy="16" r="4" />
+            <path d="M7 37c0-8 4-14 11-14s11 6 11 14M26 28c2-3 5-4 8-3 5 1 7 6 7 12M5 40h38" />
           </symbol>
           <symbol id="timeline-icon-offering" viewBox="0 0 48 48">
             <path d="M10 28h28l-4 8H14zM14 24h20M17 20h14M20 16h8M24 7v9M18 12l6 4 6-4" />
             <path d="M13 39h22M17 43h14" />
-          </symbol>
-          <symbol id="timeline-icon-vessel" viewBox="0 0 48 48">
-            <path d="M18 10h12M20 10V6h8v4M16 15h16l-2 5c5 3 7 8 5 13-1 5-5 8-11 8s-10-3-11-8c-2-5 0-10 5-13z" />
-            <path d="M16 20h16M20 25h8M19 36h10M14 44h20M19 41v3m10-3v3" />
           </symbol>
           <symbol id="timeline-icon-meal" viewBox="0 0 48 48">
             <circle cx="24" cy="25" r="12" />
@@ -310,14 +303,8 @@
             <path d="M14.5 16c-3-4 3-5 0-9M24.5 11c-3-4 3-5 0-9M34.5 16c-3-4 3-5 0-9" />
           </symbol>
           <symbol id="timeline-icon-procession" viewBox="0 0 48 48">
-            <path d="M5 20c3-9 10-14 19-14s16 5 19 14H5Z" />
-            <path d="M24 6v21m-9-14 9 14 9-14M5 20h38M12 24v4m12-4v4m12-4v4" />
-            <path d="M9 30h30M13 30v8m22-8v8M9 38h30M15 42h18" />
-          </symbol>
-          <symbol id="timeline-icon-gifts" viewBox="0 0 48 48">
-            <path d="M6 33h36v8H6zM10 29h28v4H10zM13 25h22v4H13z" />
-            <path d="M13 25v-7h7v7m8 0v-7h7v7M16.5 18c-4-2-2-6 1-5 2 1 2 3 2.5 5m9 0c4-2 2-6-1-5-2 1-2 3-2.5 5" />
-            <path d="M10 44h28" />
+            <path d="M7 19h34L24 7 7 19ZM10 22h28M12 22v18M24 22v18M36 22v18M7 41h34" />
+            <path d="M17 19c0-4 3-7 7-7s7 3 7 7" />
           </symbol>
           <symbol id="timeline-icon-rings" viewBox="0 0 48 48">
             <circle cx="19" cy="27" r="11" />
@@ -338,11 +325,6 @@
           <symbol id="timeline-icon-temple" viewBox="0 0 48 48">
             <path d="m5 20 19-13 19 13H5ZM9 22h30M12 22v18M20 22v18M28 22v18M36 22v18M7 41h34M24 7V3M21 5h6" />
           </symbol>
-          <symbol id="timeline-icon-document" viewBox="0 0 48 48">
-            <path d="M11 5h20l7 7v25a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3Z" />
-            <path d="M30 5v8h8M14 18h15M14 23h12M14 29h6" />
-            <path d="m22 35 12-12 4 4-12 12-6 2zM22 35l4 4" />
-          </symbol>
         </svg>
         <div class="wedding-timeline__days">
           <article class="wedding-timeline__day reveal">
@@ -350,29 +332,29 @@
             <h3>Friday, 18 December 2026</h3>
             <ol class="wedding-timeline__list">
               <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-scroll"></use>
+                    <use href="#timeline-icon-candles"></use>
                   </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>02:00 PM</time>
                   <p lang="km">ពិធីសែនក្រុងពាលី</p>
                 </div>
               </li>
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-monk"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><img
+                    src="assets/images/optimized/monk-chanting.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>03:00 PM</time>
                   <p lang="km">ពិធីសូត្រមន្តចម្រើនព្រះបរិត្ត</p>
                 </div>
               </li>
               <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-vessel"></use>
+                    <use href="#timeline-icon-offering"></use>
                   </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>04:00 PM</time>
                   <p lang="km">ពិធីជាវខាន់ស្លា</p>
                 </div>
               </li>
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-meal"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><img
+                    src="assets/images/optimized/plate-fork-spoon.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>05:00 PM</time>
                   <p lang="km">អញ្ចើញភ្ងៀវកិតិ្តយសពិសាអាហារពេលល្ងាច</p>
                 </div>
@@ -383,23 +365,23 @@
             <p class="eyebrow">DAY TWO</p>
             <h3>Saturday, 19th December 2026</h3>
             <ol class="wedding-timeline__list">
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-gifts"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon wedding-timeline__icon--large"><img
+                    src="assets/images/optimized/four-person-pair.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>06:00 AM</time>
                   <p lang="km">ជួបជុំភ្ងៀវកិតិ្តយសរៀបចំពិធីហែជំនូន</p>
                 </div>
               </li>
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-procession"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon wedding-timeline__icon--large"><img
+                    src="assets/images/optimized/couple-under-parasol.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>07:00 AM</time>
                   <p lang="km">ពិធីហែជំនូន(កំណត់)ចូលរោងជ័យ</p>
                 </div>
               </li>
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-meal"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><img
+                    src="assets/images/optimized/plate-fork-spoon.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>07:30 AM</time>
                   <p lang="km">អញ្ចើញភ្ងៀវកិតិ្តយសពិសារអាហារពេលព្រឹក</p>
                 </div>
@@ -411,44 +393,44 @@
                   <p lang="km">ពិធីពិសាស្លាកំណត់</p>
                 </div>
               </li>
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-rings"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon wedding-timeline__icon--large"><img
+                    src="assets/images/optimized/wedding-rings.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>08:30 AM</time>
                   <p lang="km">ពិធីបំពាក់ចិញ្ចៀន</p>
                 </div>
               </li>
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-flower"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><img
+                    src="assets/images/optimized/scissors-mirror.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>09:00 AM</time>
                   <p lang="km">ពិធីកាត់សក់បង្កក់សិរីកូនប្រុស កូនស្រី</p>
                 </div>
               </li>
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-family"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><img
+                    src="assets/images/optimized/praying-couple.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>10:00 AM</time>
                   <p lang="km">ពិធីសំពះផ្ទឹមចងដៃ បង្វិលពពិល និងព្រះថោងនាងនាគ</p>
                 </div>
               </li>
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-document"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
-                <div><time>11:00 PM</time>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><img
+                    src="assets/images/optimized/pen-paper.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+                <div><time>11:00 AM</time>
                   <p lang="km">ពិធីចុះសំបុត្រអាពាហ៍ពិពាហ៍</p>
                 </div>
               </li>
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-meal"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><img
+                    src="assets/images/optimized/plate-fork-spoon.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>12:00 PM</time>
                   <p lang="km">អញ្ចើញភ្ងៀវកិតិ្តយសពិសារអាហារថ្ងៃត្រង់</p>
                 </div>
               </li>
-              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><svg aria-hidden="true">
-                    <use href="#timeline-icon-temple"></use>
-                  </svg></span><span class="wedding-timeline__node" aria-hidden="true"></span>
+              <li class="wedding-timeline__item"><span class="wedding-timeline__icon"><img
+                    src="assets/images/optimized/plate-fork-spoon.png" alt="" aria-hidden="true" loading="lazy"
+                    decoding="async" /></span><span class="wedding-timeline__node" aria-hidden="true"></span>
                 <div><time>05:00 PM</time>
                   <p lang="km">ទទួលភ្ងៀវកិតិ្តយសពិសារអាហារ</p>
                 </div>
@@ -491,9 +473,9 @@
           <button class="btn btn--outline gift__toggle" id="gift-toggle" type="button" aria-expanded="false"
             aria-controls="gift-content"><span id="gift-toggle-label">Accept a gift</span></button>
           <div class="gift__content" id="gift-content" hidden>
-            <img class="gift__photo" id="gift-photo" src="assets/images/optimized/aba-gift-couple-qr.png"
-              alt="Veha and Kimmey holding their ABA payment QR code" loading="lazy" decoding="async" />
-            <a class="btn btn--outline" id="gift-payment-link" href="https://pay.ababank.com/oRF8/ea7aq2e8"
+            <img class="gift__photo" id="gift-photo" src="assets/images/optimized/aba-gift-card-bride.png"
+              alt="The bride presenting the ABA payment QR card" loading="lazy" decoding="async" />
+            <a class="btn btn--outline" id="gift-payment-link" href="https://pay.ababank.com/oRF8/duw032z5"
               target="_blank" rel="noopener noreferrer">Send a gift via ABA Pay</a>
           </div>
         </div>

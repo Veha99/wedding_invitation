@@ -150,8 +150,8 @@
     $('cover-names').innerHTML = `<span class="intro__name-first">${displayShort1}</span> <em>&</em> <span class="intro__name-second">${displayShort2}</span>`;
     setText('hero-name1', displayShort1);
     setText('hero-name2', displayShort2);
-    setText('story-signature', displayNames);
-    setText('footer-names', displayNames);
+    setText('story-signature', `${displayShort1} & ${displayShort2}`);
+    setText('footer-names', isKhmer ? 'វេហា & គីមមុី' : names);
     if ($('gift-photo')) $('gift-photo').alt = isKhmer
       ? `រូបថត ${displayNames} កាន់កូដ QR ទូទាត់ ABA`
       : `${short1} and ${short2} holding their ABA payment QR code`;
