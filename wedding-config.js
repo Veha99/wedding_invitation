@@ -9,7 +9,7 @@ window.WEDDING_CONFIG = {
   shortName1: 'Veha',
   shortName2: 'Kimmey',
   shortName1Km: 'វេហា',
-  shortName2Km: 'គីមមុី',
+  shortName2Km: 'គីមម៉ី',
   initials: 'V & K',
 
   // Cambodia time (UTC+7). Example only, not a verified event date.

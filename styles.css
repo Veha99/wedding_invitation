@@ -973,6 +973,10 @@ html:not([lang="km"]) .intro__heading {
     padding: 0 7px
 }
 
+html:not([lang="km"]) .intro__heading em {
+    margin-left: 8px
+}
+
 html[lang="en"] .intro__heading .intro__name-first {
     display: inline-block;
     transform: translateX(11px)
@@ -1099,6 +1103,18 @@ html[lang="en"] .intro__heading .intro__name-first {
     font: 400 clamp(40px, 4.5vw, 60px)/1 var(--font-script);
     color: var(--gold);
     margin: 34px 0 4px
+}
+
+@media(min-width:761px) {
+    html:not([lang="km"]) .hero__script {
+        margin-bottom: 18px
+    }
+}
+
+@media(max-width:760px) {
+    html:not([lang="km"]) .hero__script {
+        margin-bottom: 18px
+    }
 }
 
 .hero__name {
